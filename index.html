@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rithika Iyer – Portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a computer science undergraduate. It shows her projects, competitions, skills and certifications in a single scrolling page with a bold coloured header and project cards. Similar to a developer portfolio or online resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1020);--ink:light-dark(#16172b,#eceefa);--mute:light-dark(#555872,#a6a9c4);--hero:#1f1d5c;--hero2:#2c2a7a;--acc:#ff7a59;--card:light-dark(#f4f4fb,#1a1b33);--line:light-dark(#e2e2ef,#2a2b48)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--hero);color:#fff;position:relative;overflow:hidden}
+nav{display:flex;gap:20px;justify-content:space-between;align-items:center;padding:18px 0;flex-wrap:wrap}
+nav b{font-family:"Space Grotesk";font-size:20px}
+nav div{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--acc)}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center;padding:40px 0 64px}
+.hero h1{font-size:clamp(40px,7vw,64px);line-height:1.02}
+.hero p{font-size:18px;max-width:34em;color:#d9d9f5;margin:18px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#1b0f0a}
+.stats{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}
+.stats div{font-size:14px;color:#c9c9ee}.stats strong{display:block;font:700 30px "Space Grotesk";color:#fff}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.art{max-width:360px}}
+</style>
+<header>
+ <div class="wrap">
+  <nav><b>Rithika Iyer</b><div><a href="#projects">Projects</a><a href="#competitions">Competitions</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+  <div class="hero">
+   <div>
+    <h1>Rithika Iyer</h1>
+    <p>Second-year B.Tech. Computer Science and Engineering student at GNITS, Hyderabad. I build Java and database-backed applications, work on robotics simulation, and have a published paper on numerical methods for differential equations.</p>
+    <div class="btns">
+     <a class="btn p" href="https://github.com/rithikaaiyer">GitHub</a>
+     <a class="btn" href="https://www.linkedin.com/in/rithika-iyer-bb09b9382/">LinkedIn</a>
+     <a class="btn" href="#contact">Contact</a>
+    </div>
+    <div class="stats">
+     <div><strong>9.38</strong>CGPA / 10</div>
+     <div><strong>4</strong>Projects</div>
+     <div><strong>3</strong>Hackathons &amp; competitions</div>
+    </div>
+   </div>
+   <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 400 340">
+     <rect x="20" y="20" width="360" height="250" rx="16" fill="#2c2a7a"/>
+     <rect x="20" y="20" width="360" height="36" rx="16" fill="#3a37a0"/>
+     <circle cx="46" cy="38" r="6" fill="#ff7a59"/><circle cx="66" cy="38" r="6" fill="#ffd166"/><circle cx="86" cy="38" r="6" fill="#7bdcb5"/>
+     <g font-family="monospace" font-size="15">
+      <text x="44" y="92" fill="#9fa3ff">class</text><text x="96" y="92" fill="#fff">Rithika {</text>
+      <text x="64" y="122" fill="#7bdcb5">String</text><text x="126" y="122" fill="#fff">college = </text><text x="216" y="122" fill="#ffd166">"GNITS"</text>
+      <text x="64" y="150" fill="#7bdcb5">String[]</text><text x="146" y="150" fill="#fff">langs = {</text>
+      <text x="84" y="176" fill="#ffd166">"Java", "Python", "C", "SQL"</text>
+      <text x="64" y="202" fill="#fff">};</text>
+      <text x="64" y="230" fill="#ff7a59">build</text><text x="110" y="230" fill="#fff">();</text>
+      <text x="44" y="256" fill="#fff">}</text>
+     </g>
+     <g transform="translate(300 250)">
+      <circle r="44" fill="#ff7a59"/>
+      <circle r="18" fill="#1f1d5c"/>
+      <g fill="#ffd166"><circle cx="0" cy="-32" r="7"/><circle cx="28" cy="16" r="7"/><circle cx="-28" cy="16" r="7"/></g>
+     </g>
+    </svg>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.edu{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;background:var(--card);border-radius:16px;padding:24px;border-left:6px solid var(--acc)}
+.edu h3{font-size:21px}.edu span{color:var(--mute)}
+</style>
+<section id="education">
+ <div class="wrap">
+  <h2>Education</h2>
+  <div class="edu">
+   <h3>G. Narayanamma Institute of Technology &amp; Science (GNITS), Hyderabad</h3><span>2025 – 2029</span>
+   <div>B.Tech. in Computer Science and Engineering · CGPA 9.38/10</div>
+  </div>
+ </div>
+</section>
+
+<style>
+#projects{background:var(--card)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:21px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:light-dark(#e8e7ff,#2c2a7a);color:light-dark(#2c2a7a,#e8e7ff)}
+.card ul{margin:4px 0 0;padding-left:18px;color:var(--mute)}.card li{margin:4px 0}
+</style>
+<section id="projects">
+ <div class="wrap">
+  <h2>Projects</h2>
+  <div class="grid" id="pg"></div>
+ </div>
+</section>
+
+<style>
+.list{display:grid;gap:16px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:20px}.row .d{color:var(--acc);font-weight:600}
+.row p{grid-column:1/-1;margin:0;color:var(--mute)}
+</style>
+<section id="competitions">
+ <div class="wrap">
+  <h2>Competitions &amp; hackathons</h2>
+  <div class="list" id="cl"></div>
+ </div>
+</section>
+
+<section id="experience" style="padding-top:0">
+ <div class="wrap">
+  <h2>Clubs &amp; activities</h2>
+  <div class="list" id="el"></div>
+ </div>
+</section>
+
+<style>
+#skills{background:var(--hero);color:#fff}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
+.sk h3{font-size:17px;color:var(--acc);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:6px 12px;border-radius:999px;background:#2c2a7a;font-size:14px}
+</style>
+<section id="skills">
+ <div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk" id="sk"></div>
+ </div>
+</section>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.cert{padding:18px 20px;border-radius:14px;background:var(--card)}
+.cert b{display:block;margin-bottom:4px}.cert span{color:var(--mute);font-size:15px}
+</style>
+<section id="certifications">
+ <div class="wrap">
+  <h2>Certifications &amp; awards</h2>
+  <div class="certs" id="ce"></div>
+ </div>
+</section>
+
+<style>
+footer{background:var(--hero);color:#fff;padding:48px 0}
+footer h2{color:#fff}
+footer .btns{margin-top:8px}
+footer small{display:block;margin-top:28px;color:#b9b9e0}
+</style>
+<footer id="contact">
+ <div class="wrap">
+  <h2>Get in touch</h2>
+  <p style="margin:0 0 14px;color:#d9d9f5">Email: 25251A0593@gnits.ac.in</p>
+  <div class="btns">
+   <a class="btn p" href="mailto:25251A0593@gnits.ac.in">Email me</a>
+   <a class="btn" href="https://github.com/rithikaaiyer">GitHub</a>
+   <a class="btn" href="https://www.linkedin.com/in/rithika-iyer-bb09b9382/">LinkedIn</a>
+  </div>
+  <small>© 2026 Rithika Iyer</small>
+ </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const P=[
+ {t:'Smart Canteen Pre-Order System',g:['CEEP Project','Java Swing','Oracle','JDBC'],b:['Lets students and staff browse the live canteen menu and pre-order before reaching the counter, receiving an order number and total bill.','Four-table Oracle schema (USERS, MENU, ORDERS, ORDER_ITEMS); JDBC transactions save each order and its items together or not at all.','Operator order tracking (Placed → Preparing → Ready → Completed) and admin tools for menu, prices, availability and daily sales reports.']},
+ {t:'Medical Expense Tracker',g:['Java','Oracle','JDBC'],b:['Desktop app to add, edit, delete, search and filter medical expense records.','User registration and login with salted PBKDF2 password hashing.','Monthly category-wise reports with transaction counts and CSV export.']},
+ {t:'Digital Payment Gateway Simulation',g:['CEEP Project','C','Data structures'],b:['Simulates an online payment gateway, storing users in a linked list and processing payment requests in FIFO order with a queue.','Validates users and balances and records each transaction as successful or failed.']},
+ {t:'Taylor Collocation Method for Differential Equations',g:['Numerical methods','Research'],b:['Approximated ODE solutions with Taylor polynomials, converting the equation into algebraic equations at collocation points.','Validated against exact solutions; published and presented at MATH π-RATES Expo 2025.']}
+];
+document.getElementById('pg').innerHTML=P.map(p=>`<article class="card"><h3>${esc(p.t)}</h3><div class="tags">${p.g.map(x=>`<span>${esc(x)}</span>`).join('')}</div><ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
+const row=r=>`<div class="row"><h3>${esc(r.t)}</h3><span class="d">${esc(r.d)}</span><p>${esc(r.p)}</p></div>`;
+document.getElementById('cl').innerHTML=[
+ {t:'e-Yantra Robotics Competition – IIT Bombay',d:'2026 – 27',p:'“Hola the Explorer” theme: programmed three simulated holonomic robots in MuJoCo to navigate an arena, avoid obstacles and coordinate to transport objects to their destinations.'},
+ {t:'CBIT Women Ideathon',d:'2026',p:'Pitched BAS (Bus Automated System), an idea that uses AI to reroute buses dynamically.'},
+ {t:'Adobe University Hackathon',d:'2026',p:'Participated and qualified for Round 1.'}
+].map(row).join('');
+document.getElementById('el').innerHTML=[
+ {t:'Member – Suswara (Singing Club), GNITS',d:'Oct 2025 – Present',p:'Organised and performed in “Swaralapana” at the Women’s Leadership Conclave 2026, receiving the Outstanding Performance award; performs at college-level events.'},
+ {t:'Coordinator – Artista (Art Club), GNITS',d:'Oct 2025 – Present',p:'Coordinates activities for the college art club.'}
+].map(row).join('');
+const S=[
+ ['Programming',['Java','Python','C','SQL']],
+ ['Frameworks & databases',['Java Swing','JDBC','Oracle Database','React (basic)']],
+ ['Tools',['VS Code','MuJoCo','MS Excel','PowerPoint','Canva']],
+ ['Coursework',['Data Structures','OOP','DBMS','Operating Systems','Discrete Mathematics','Linear Algebra']]
+];
+document.getElementById('sk').innerHTML=S.map(([h,xs])=>`<div><h3>${esc(h)}</h3><div class="chips">${xs.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+document.getElementById('ce').innerHTML=[
+ ['Silver Certificate – Wadhwani Foundation','Completed the Ignite course and developed a certified practice venture, recognised for excellence and real-world impact.'],
+ ['Infosys Springboard','Full Stack Development; Beginning Frontend Development with React; Learning React.'],
+ ['Scaler','DBMS – Fundamentals and Advanced Concepts; Operating Systems – Fundamentals.'],
+ ['ExcelR','C Programming (online).'],
+ ['Published paper','“Solving Differential Equations Using the Taylor Collocation Method”, MATH π-RATES Expo 2025.'],
+ ['Outstanding Performance Award','Swaralapana, Women’s Leadership Conclave 2026.']
+].map(([b,s])=>`<div class="cert"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
